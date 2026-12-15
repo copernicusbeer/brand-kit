@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copernicus event poster template</title>
+<!--
+  Copernicus Beer: event poster, A-series portrait (prints on A4/A3 via the browser's Print → Save as PDF,
+  margins "none", background graphics on). Click any text to edit it. Replace every [placeholder].
+-->
+<style>
+  @font-face { font-family: "Source Code Pro"; font-weight: 200 900; src: url("../fonts/SourceCodeVF-Upright.otf.woff2") format("woff2"); }
+  @font-face { font-family: "Roboto"; font-weight: 300 700; src: url("../fonts/roboto-latin.woff2") format("woff2"); }
+  @page { size: A4 portrait; margin: 0; }
+  :root { --ink: #000; --paper: #fff; --red: #DE300D; --grey: #54595F; --mono: "Source Code Pro", "Roboto Mono", ui-monospace, monospace; --sans: Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e3e3e3; }
+  .poster {
+    width: 210mm; height: 297mm; margin: 10mm auto; background: var(--paper); color: var(--ink);
+    display: grid; grid-template-columns: 34mm 1fr; overflow: hidden;
+  }
+  /* vertical strip, like the label */
+  .strip { display: flex; flex-direction: column; align-items: center; gap: 8mm; padding: 14mm 0; background: linear-gradient(90deg, #E3E3E3, #EBEBEB 55%, #BABABA); }
+  .strip img { width: 20mm; height: 20mm; }
+  .wordmark { writing-mode: vertical-rl; transform: rotate(180deg); font: 800 21mm/1 var(--mono); letter-spacing: .5mm; margin: 0; }
+  .content { padding: 18mm 16mm 14mm; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10mm; }
+  .title { margin: 0; font: 800 34mm/.95 var(--mono); letter-spacing: -1mm; display: grid; grid-template-columns: repeat(3, 1fr); }
+  .question { margin: 0; font: 700 9mm/1.25 var(--mono); }
+  .program { align-self: end; margin: 0; padding: 0; list-style: none; font: 500 4.6mm/1.7 var(--mono); color: var(--grey); }
+  .program b { color: var(--ink); }
+  .foot { display: flex; justify-content: space-between; align-items: end; gap: 8mm; }
+  .when { font: 700 6.4mm/1.35 var(--mono); }
+  .when .date { color: var(--red); }
+  .cta { display: inline-block; padding: 5mm 9mm; border-radius: 1.3mm; background: var(--red); color: #fff; font: 500 5mm/1 var(--sans); text-transform: uppercase; white-space: nowrap; }
+  .small { margin-top: 3mm; font: 300 3.4mm/1.4 var(--mono); color: var(--grey); }
+  @media print { body { background: none; } .poster { margin: 0; } }
+</style>
+</head>
+<body>
+<main class="poster" contenteditable="true" spellcheck="false">
+  <aside class="strip">
+    <img src="../logos/Copernicus%20Logo@2x.png" alt="Copernicus Beer logo">
+    <p class="wordmark">COPERNICUS</p>
+  </aside>
+  <section class="content">
+    <h1 class="title"><span>C</span><span>O</span><span>P</span><span>W</span><span>N</span><span>T</span><span>F</span><span>S</span><span>T</span></h1>
+    <p class="question">What would you change if you co-owned your local pub?</p>
+    <ul class="program">
+      <li><b>17:00</b> Doors open</li>
+      <li><b>18:00</b> Networking tables: meet the token holders</li>
+      <li><b>19:00</b> Beer, wurst &amp; music</li>
+      <li><b>20:00</b> The web3 pub quiz</li>
+    </ul>
+    <div class="foot">
+      <div>
+        <div class="when"><span class="date">Friday [date]</span><br>[Venue], [City]</div>
+        <div class="small">First round is on us · 18+ · copernicusbeer.xyz</div>
+      </div>
+      <span class="cta">Yes, I will join!</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

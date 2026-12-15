@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copernicus slides template</title>
+<!--
+  Copernicus Beer: 16:9 slide templates (1920 × 1080). Click to edit. Duplicate a <section class="slide"> for more slides.
+  Print → Save as PDF (landscape, margins none, background graphics on) to export a deck.
+-->
+<style>
+  @font-face { font-family: "Source Code Pro"; font-weight: 200 900; src: url("../fonts/SourceCodeVF-Upright.otf.woff2") format("woff2"); }
+  @font-face { font-family: "Roboto"; font-weight: 300 700; src: url("../fonts/roboto-latin.woff2") format("woff2"); }
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --ink: #000; --paper: #fff; --red: #DE300D; --maroon: #470E0E; --grey: #737373; --mono: "Source Code Pro", "Roboto Mono", ui-monospace, monospace; --sans: Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e3e3e3; }
+  .slide { position: relative; width: 1920px; height: 1080px; margin: 40px auto; padding: 120px 160px; background: var(--paper); color: var(--ink); overflow: hidden; break-after: page; font: 400 34px/1.5 var(--sans); }
+  .slide h1, .slide h2 { font-family: var(--mono); font-weight: 700; margin: 0; }
+  .num { position: absolute; right: 60px; bottom: 44px; font: 300 22px var(--mono); color: var(--grey); }
+  /* title */
+  .title { display: grid; place-items: center; text-align: center; align-content: center; gap: 60px; }
+  .title img { width: 340px; height: 340px; }
+  .title h1 { font-size: 72px; line-height: 1.2; max-width: 1300px; }
+  /* statement */
+  .statement { display: grid; align-content: center; }
+  .statement h2 { font-size: 110px; line-height: 1.1; letter-spacing: -2px; max-width: 1500px; }
+  .statement h2 em { font-style: normal; color: var(--red); }
+  /* content */
+  .content { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
+  .content h2 { font-size: 64px; line-height: 1.15; color: var(--maroon); margin-bottom: 40px; }
+  .content p { color: var(--grey); margin: 0 0 24px; }
+  .content img { width: 100%; height: 760px; object-fit: cover; }
+  /* closing */
+  .closing { display: grid; grid-template-columns: 34% 1fr; padding: 0; }
+  .closing .strip { background: linear-gradient(90deg, #E3E3E3, #EBEBEB 55%, #BABABA); display: grid; place-items: center; }
+  .closing .strip img { width: 300px; }
+  .closing .body { padding: 160px 140px; display: grid; align-content: center; gap: 50px; }
+  .closing h2 { font-size: 88px; line-height: 1.15; }
+  .closing p { font: 500 34px/1.6 var(--mono); color: var(--grey); margin: 0; }
+  .btn { display: inline-block; width: fit-content; padding: 28px 56px; border-radius: 7px; background: var(--red); color: #fff; font: 500 30px/1 var(--sans); text-transform: uppercase; }
+  @media print { body { background: none; } .slide { margin: 0; } }
+</style>
+</head>
+<body contenteditable="true" spellcheck="false">
+
+<section class="slide title">
+  <img src="../logos/Copernicus%20Logo@4x.png" alt="Copernicus Beer logo">
+  <h1>What if drinking beer would make the world a better place?</h1>
+  <span class="num">1</span>
+</section>
+
+<section class="slide statement">
+  <h2>The earth moved.<br>So can <em>ownership</em>.</h2>
+  <span class="num">2</span>
+</section>
+
+<section class="slide content">
+  <div>
+    <h2>24 owners.<br>One beer.</h2>
+    <p>Copernicus Beer is owned by 24 token holders who together form the Copernicus Beer DAO.</p>
+    <p>Each owns one of the 24 QR codes on the label, and any of them can brew the beer locally.</p>
+  </div>
+  <img src="../examples/home-bottle-qr-grid.webp" alt="Copernicus bottle in front of the 24 QR codes" style="object-fit:contain">
+  <span class="num">3</span>
+</section>
+
+<section class="slide closing">
+  <div class="strip"><img src="../logos/Copernicus%20Logo@4x.png" alt="Copernicus Beer logo"></div>
+  <div class="body">
+    <h2>Cheers to Copernicus.<br>Huzzah!</h2>
+    <p>t.me/copernicusbeer · @copernicusbeer<br>info@copernicusbeer.xyz</p>
+    <span class="btn">Let's drink to that!</span>
+  </div>
+  <span class="num">4</span>
+</section>
+
+</body>
+</html>

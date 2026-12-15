@@ -1,0 +1,393 @@
+{
+  "$schema_note": "Copernicus Beer colour tokens. Hex/RGB are sRGB. 'contrast' is the WCAG 2.x contrast ratio. See STYLE.md for usage and references/source-material.md for how each value was extracted.",
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "status_legend": {
+    "exact": "Value is stored literally in a source file (CSS or PDF colour operator).",
+    "sampled": "Value was measured from pixels of a raster source. Treat as approximate (±a few units).",
+    "converted": "Screen value converted from an exact CMYK print value; depends on the colour profile."
+  },
+  "core": {
+    "ink": {
+      "name": "Ink",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "role": "primary",
+      "usage": "Wordmark, headlines, QR codes, body text on print. The label, coupon and coaster are essentially black on white/silver.",
+      "source": "free-drinks@12x.pdf (CMYK 0/0/0/100); Etiket definitief.jpeg (text ≈ #060606)",
+      "status": "exact",
+      "contrast": {
+        "on_white": 21.0,
+        "on_black": 1.0
+      },
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    "paper": {
+      "name": "Paper",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "background",
+      "usage": "Default background for every application. Generous white space.",
+      "source": "free-drinks@12x.pdf (CMYK 0/0/0/0); website --bg",
+      "status": "exact",
+      "contrast": {
+        "on_white": 1.0,
+        "on_black": 21.0
+      },
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "cap_red": {
+      "name": "Cap Red",
+      "hex": "#C81F21",
+      "rgb": [
+        200,
+        31,
+        33
+      ],
+      "role": "accent",
+      "usage": "The red of the bottle cap on Copernicus' head: the only colour in the logo. Use as the signature accent, sparingly.",
+      "source": "Copernicus Logo@4x.png, dominant colour of the cap",
+      "status": "sampled",
+      "contrast": {
+        "on_white": 5.72,
+        "on_black": 3.67
+      },
+      "note": "The cap is a photographic raster with highlights and shadows (#A51D23, #571318). #C81F21 is its dominant mid-tone."
+    },
+    "coupon_red": {
+      "name": "Coupon Red",
+      "hex": "#EF3436",
+      "rgb": [
+        239,
+        52,
+        54
+      ],
+      "role": "accent",
+      "usage": "Red call-to-action block on the 'Drink a Copernicus for free' coupon. Print reference for red surfaces.",
+      "source": "free-drinks@12x.pdf, fill colour of the CTA box",
+      "status": "converted",
+      "contrast": {
+        "on_white": 4.03,
+        "on_black": 5.21
+      },
+      "cmyk": [
+        0,
+        87,
+        82,
+        0
+      ],
+      "note": "White text on this red reaches 4.0:1, enough for large/bold text only."
+    },
+    "web_red": {
+      "name": "Web Red",
+      "hex": "#DE300D",
+      "rgb": [
+        222,
+        48,
+        13
+      ],
+      "role": "accent",
+      "usage": "Buttons, hover states, highlighted words and #QR titles on the website. Default red for screens.",
+      "source": "copernicusbeer-website style.css --accent (from the original Elementor global kit)",
+      "status": "exact",
+      "contrast": {
+        "on_white": 4.63,
+        "on_black": 4.53
+      }
+    },
+    "maroon": {
+      "name": "Maroon",
+      "hex": "#470E0E",
+      "rgb": [
+        71,
+        14,
+        14
+      ],
+      "role": "primary",
+      "usage": "Headings on the website. Close to the deepest shadow of the cap (#571318).",
+      "source": "style.css --primary",
+      "status": "exact",
+      "contrast": {
+        "on_white": 15.71,
+        "on_black": 1.34
+      }
+    }
+  },
+  "neutrals": {
+    "label_silver_light": {
+      "name": "Label Silver (light)",
+      "hex": "#EBEBEB",
+      "rgb": [
+        235,
+        235,
+        235
+      ],
+      "role": "background",
+      "usage": "Lightest part of the metallic/silver label background.",
+      "source": "Etiket definitief.jpeg",
+      "status": "sampled",
+      "contrast": {
+        "on_white": 1.19,
+        "on_black": 17.62
+      }
+    },
+    "label_silver": {
+      "name": "Label Silver",
+      "hex": "#E3E3E3",
+      "rgb": [
+        227,
+        227,
+        227
+      ],
+      "role": "background",
+      "usage": "Base tone of the silver label gradient. Use a soft silver gradient, never a colour gradient.",
+      "source": "Etiket definitief.jpeg",
+      "status": "sampled",
+      "contrast": {
+        "on_white": 1.28,
+        "on_black": 16.36
+      }
+    },
+    "label_silver_dark": {
+      "name": "Label Silver (shade)",
+      "hex": "#BABABA",
+      "rgb": [
+        186,
+        186,
+        186
+      ],
+      "role": "background",
+      "usage": "Darkest band of the label's metallic sheen.",
+      "source": "Etiket definitief.jpeg",
+      "status": "sampled",
+      "contrast": {
+        "on_white": 1.94,
+        "on_black": 10.82
+      }
+    },
+    "logo_disc": {
+      "name": "Logo Disc",
+      "hex": "#F5F5F5",
+      "rgb": [
+        245,
+        245,
+        245
+      ],
+      "role": "background",
+      "usage": "Light grey of the disc behind the portrait.",
+      "source": "Copernicus Logo.pdf, vector fill 0.961 0.961 0.96",
+      "status": "exact",
+      "contrast": {
+        "on_white": 1.09,
+        "on_black": 19.26
+      }
+    },
+    "text_grey": {
+      "name": "Text Grey",
+      "hex": "#737373",
+      "rgb": [
+        115,
+        115,
+        115
+      ],
+      "role": "text",
+      "usage": "Body copy on the website.",
+      "source": "style.css --text (original #7A7A7A, darkened for WCAG AA)",
+      "status": "exact",
+      "contrast": {
+        "on_white": 4.74,
+        "on_black": 4.43
+      }
+    },
+    "slate": {
+      "name": "Slate",
+      "hex": "#54595F",
+      "rgb": [
+        84,
+        89,
+        95
+      ],
+      "role": "text",
+      "usage": "Secondary text, strong text, borders of the QR info box, rules.",
+      "source": "style.css --secondary",
+      "status": "exact",
+      "contrast": {
+        "on_white": 7.07,
+        "on_black": 2.97
+      }
+    },
+    "menu_grey": {
+      "name": "Menu Grey",
+      "hex": "#BBB7B7",
+      "rgb": [
+        187,
+        183,
+        183
+      ],
+      "role": "text",
+      "usage": "Inactive menu items (large text only; low contrast).",
+      "source": "style.css --muted",
+      "status": "exact",
+      "contrast": {
+        "on_white": 1.99,
+        "on_black": 10.57
+      }
+    },
+    "brand_grey": {
+      "name": "Wordmark Grey",
+      "hex": "#3A3A3A",
+      "rgb": [
+        58,
+        58,
+        58
+      ],
+      "role": "text",
+      "usage": "Text wordmark 'COPERNICUS BEER' in the website header.",
+      "source": "style.css .brand",
+      "status": "exact",
+      "contrast": {
+        "on_white": 11.37,
+        "on_black": 1.85
+      }
+    },
+    "field": {
+      "name": "Field",
+      "hex": "#F3F3F3",
+      "rgb": [
+        243,
+        243,
+        243
+      ],
+      "role": "background",
+      "usage": "Form field background in pop-ups.",
+      "source": "style.css --field-bg",
+      "status": "exact",
+      "contrast": {
+        "on_white": 1.11,
+        "on_black": 18.93
+      }
+    },
+    "line": {
+      "name": "Line",
+      "hex": "#D6D6D6",
+      "rgb": [
+        214,
+        214,
+        214
+      ],
+      "role": "border",
+      "usage": "Hairlines, table and FAQ dividers.",
+      "source": "style.css --line",
+      "status": "exact",
+      "contrast": {
+        "on_white": 1.45,
+        "on_black": 14.45
+      }
+    }
+  },
+  "functional": {
+    "link": {
+      "name": "Link Pink",
+      "hex": "#CC3366",
+      "rgb": [
+        204,
+        51,
+        102
+      ],
+      "role": "link",
+      "usage": "Inline text links on the website (inherited from the Elementor kit).",
+      "source": "style.css --link",
+      "status": "exact",
+      "contrast": {
+        "on_white": 4.96,
+        "on_black": 4.23
+      },
+      "note": "Not seen in any original print material. Open question whether to keep it; see references/open-questions.md."
+    },
+    "focus": {
+      "name": "Focus",
+      "hex": "#DE300D",
+      "rgb": [
+        222,
+        48,
+        13
+      ],
+      "role": "focus",
+      "usage": "2px focus outline.",
+      "source": "style.css :focus-visible",
+      "status": "exact",
+      "contrast": {
+        "on_white": 4.63,
+        "on_black": 4.53
+      }
+    },
+    "error": {
+      "name": "Error",
+      "hex": "#DE300D",
+      "rgb": [
+        222,
+        48,
+        13
+      ],
+      "role": "error",
+      "usage": "Form error messages use the accent red.",
+      "source": "style.css .form-status.is-error",
+      "status": "exact",
+      "contrast": {
+        "on_white": 4.63,
+        "on_black": 4.53
+      }
+    },
+    "button_hover": {
+      "name": "Button Hover",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "role": "interactive",
+      "usage": "Buttons turn black on hover.",
+      "source": "style.css .btn:hover",
+      "status": "exact",
+      "contrast": {
+        "on_white": 21.0,
+        "on_black": 1.0
+      }
+    }
+  },
+  "recommended_usage": {
+    "status": "proposal",
+    "note": "How the established colours should be combined. Not yet approved by the DAO.",
+    "screen": {
+      "background": "paper",
+      "text": "ink or maroon for headings, text_grey for body",
+      "accent": "web_red",
+      "accent_share": "≤ 10% of a composition"
+    },
+    "print": {
+      "background": "paper or label silver",
+      "text": "ink (K100)",
+      "accent": "coupon_red (CMYK 0/87/82/0)"
+    },
+    "one_red_rule": "Use one red per composition. Do not mix Cap Red, Coupon Red and Web Red side by side."
+  }
+}
