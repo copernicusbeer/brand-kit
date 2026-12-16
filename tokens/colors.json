@@ -1,0 +1,30 @@
+{
+  "$description": "Copernicus Beer colours. HEX and RGB are sRGB. 'contrast' is the WCAG ratio on white. 'status': exact = stored literally in a source file; sampled = measured from pixels (±a few units); converted = screen value of an exact CMYK value. Usage: STYLE.md. Sources: references/source-material.md.",
+  "version": "1.1.0",
+  "updated": "2026-12-16",
+  "rules": {
+    "red_share": "About 10% or less of a composition.",
+    "reds_per_composition": 1,
+    "screen_red": "web_red",
+    "print_red": "coupon_red",
+    "only_gradient": ["silver_light", "silver", "silver_shade"]
+  },
+  "core": {
+    "ink":        { "hex": "#000000", "rgb": [0, 0, 0],       "cmyk": [0, 0, 0, 100], "contrast": 21.0, "status": "exact",     "use": "Headlines, wordmark, QR codes, text" },
+    "paper":      { "hex": "#FFFFFF", "rgb": [255, 255, 255], "cmyk": [0, 0, 0, 0],   "contrast": 1.0,  "status": "exact",     "use": "Default background" },
+    "web_red":    { "hex": "#DE300D", "rgb": [222, 48, 13],                           "contrast": 4.63, "status": "exact",     "use": "The red on screen: buttons, highlights, accents" },
+    "coupon_red": { "hex": "#EF3436", "rgb": [239, 52, 54],   "cmyk": [0, 87, 82, 0], "contrast": 4.03, "status": "converted", "use": "The red in print. White text only when large or bold" },
+    "cap_red":    { "hex": "#C81F21", "rgb": [200, 31, 33],                           "contrast": 5.72, "status": "sampled",   "use": "The cap in the logo artwork only" },
+    "maroon":     { "hex": "#470E0E", "rgb": [71, 14, 14],                            "contrast": 15.71, "status": "exact",    "use": "Optional deep red for large dark areas" }
+  },
+  "neutrals": {
+    "silver_light": { "hex": "#EBEBEB", "rgb": [235, 235, 235], "contrast": 1.19, "status": "sampled", "use": "Highlight of the label gradient" },
+    "silver":       { "hex": "#E3E3E3", "rgb": [227, 227, 227], "contrast": 1.28, "status": "sampled", "use": "Label background, quiet panels, hairlines" },
+    "silver_shade": { "hex": "#BABABA", "rgb": [186, 186, 186], "contrast": 1.94, "status": "sampled", "use": "Shade of the label gradient" },
+    "text_grey":    { "hex": "#737373", "rgb": [115, 115, 115], "contrast": 4.74, "status": "exact",   "use": "Body text on screen" },
+    "slate":        { "hex": "#54595F", "rgb": [84, 89, 95],    "contrast": 7.07, "status": "exact",   "use": "Secondary text, borders" }
+  },
+  "logo_only": {
+    "logo_disc": { "hex": "#F5F5F5", "status": "exact", "use": "Disc behind the portrait in the logo. Not a design colour." }
+  }
+}
