@@ -1,205 +1,47 @@
 {
-  "$schema_note": "Copernicus Beer typography tokens. Sizes in px unless noted (1rem = 16px). 'status' tells you whether a value is established in a source or proposed. See STYLE.md.",
-  "version": "1.0.0",
-  "updated": "2026-12-15",
+  "$description": "Copernicus Beer typography. Sizes in px. Usage: STYLE.md.",
+  "version": "1.1.0",
+  "updated": "2026-12-16",
   "families": {
-    "brand_mono": {
+    "mono": {
       "name": "Source Code Pro",
-      "role": "Original brand typeface: the COPERNICUS wordmark on the label, the URL in the logo, the coupon headline and the circular question on the coaster.",
-      "foundry": "Adobe (Paul D. Hunt)",
-      "license": "SIL Open Font License 1.1",
+      "role": "Headlines, wordmark, labels, quotes. The only monospace.",
       "file": "assets/fonts/SourceCodeVF-Upright.otf.woff2",
-      "weights_available": "200–900 (variable)",
-      "source": "Embedded as 'SourceCodeVariable-Roman' in Copernicus Logo.pdf, free-drinks@12x.pdf and the AZ coaster PDF. The wordmark on Etiket definitief.jpeg visually matches (raster, so not machine-verifiable).",
-      "status": "established",
-      "stack": "\"Source Code Pro\", \"Roboto Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      "weights": "200-900 (variable)",
+      "license": "SIL OFL 1.1",
+      "source": "Logo URL, coupon headline and coaster (embedded in the PDFs); label wordmark (visual match)",
+      "stack": "\"Source Code Pro\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
     },
-    "web_mono": {
-      "name": "Roboto Mono",
-      "role": "Monospace used on the current website for headings, navigation, labels and the header wordmark. Inherited from the original WordPress/Elementor global kit.",
-      "license": "Apache License 2.0 (Google Fonts)",
-      "file": "assets/fonts/roboto-mono-latin.woff2",
-      "weights_available": "100–700 (variable)",
-      "source": "copernicusbeer-website style.css",
-      "status": "established (website)",
-      "stack": "\"Roboto Mono\", \"Source Code Pro\", ui-monospace, Menlo, monospace",
-      "note": "Two monospaces are in use. Which one should be the single brand mono is an open question. Until it's decided, use Source Code Pro for logos, labels and print, and Roboto Mono on the existing website."
+    "sans": {
+      "name": "Roboto",
+      "role": "Body text and buttons on screen.",
+      "file": "assets/fonts/roboto-latin.woff2",
+      "weights": "300-700 (variable)",
+      "license": "Apache 2.0",
+      "stack": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
     },
     "print_sans": {
       "name": "Helvetica Neue",
-      "role": "Supporting sans for small print: the coupon CTA text (Medium, uppercase) and, visually, the ingredients and legal text on the label.",
-      "license": "Commercial (Linotype/Monotype). Not included in this repository.",
-      "source": "Embedded as 'HelveticaNeue-Medium' in free-drinks@12x.pdf",
-      "status": "established (print)",
+      "role": "Body text and small print in print (coupon CTA, label legal text).",
+      "license": "Commercial, not included",
       "stack": "\"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif"
-    },
-    "web_sans": {
-      "name": "Roboto",
-      "role": "Body copy, buttons and form inputs on the website.",
-      "license": "Google Fonts (see assets/fonts/README.md)",
-      "file": "assets/fonts/roboto-latin.woff2",
-      "weights_available": "300–700 (variable)",
-      "source": "copernicusbeer-website style.css",
-      "status": "established (website)",
-      "stack": "\"Roboto\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif"
     }
+  },
+  "rules": {
+    "headline_case": "sentence",
+    "headline_tracking": "-0.03em",
+    "body_min_size": 16,
+    "no_other_typefaces": true
   },
   "styles": {
-    "wordmark": {
-      "family": "brand_mono",
-      "weight": 700,
-      "case": "uppercase",
-      "letter_spacing": "0",
-      "usage": "COPERNICUS set in bold caps, rotated 90° (reading bottom-to-top) on the label and bottle. It is a typographic element, not a logo replacement.",
-      "source": "Etiket definitief.jpeg, bottle mockups",
-      "status": "established (weight estimated visually)"
-    },
-    "display": {
-      "family": "brand_mono / web_mono",
-      "weight": "600 on the website (Roboto Mono); bold ≈700 on print (Source Code Pro, estimated visually)",
-      "size": "clamp(41.6px, 9vw, 94px)",
-      "line_height": 1.2,
-      "letter_spacing": "-1.6px",
-      "case": "sentence",
-      "usage": "Hero headlines ('Cheers to Copernicus. Huzzah!', 'Drink a Copernicus for free.')",
-      "source": "website .fs-hero; coupon headline",
-      "status": "established"
-    },
-    "h1": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 40,
-      "size_mobile": 32,
-      "line_height": 1.2,
-      "color": "maroon",
-      "source": "style.css",
-      "status": "established"
-    },
-    "h2": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 32,
-      "size_mobile": 25.6,
-      "line_height": 1.2,
-      "color": "maroon",
-      "source": "style.css",
-      "status": "established"
-    },
-    "h3": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 28,
-      "line_height": 1.2,
-      "color": "maroon",
-      "source": "style.css",
-      "status": "established"
-    },
-    "h4": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 24,
-      "line_height": 1.2,
-      "color": "maroon",
-      "source": "style.css",
-      "status": "established"
-    },
-    "lead": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 24,
-      "size_mobile": 19.2,
-      "line_height": 1.5,
-      "usage": "Intro statements and manifesto lines.",
-      "source": "style.css .lead",
-      "status": "established"
-    },
-    "question": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 30,
-      "size_mobile": 20.8,
-      "line_height": 1.5,
-      "color": "text_grey",
-      "usage": "The question or quote on each QR page.",
-      "source": "style.css .qr-excerpt",
-      "status": "established"
-    },
-    "body": {
-      "family": "web_sans",
-      "weight": 400,
-      "size": 16,
-      "line_height": 1.5,
-      "color": "text_grey",
-      "source": "style.css body",
-      "status": "established"
-    },
-    "button": {
-      "family": "web_sans",
-      "weight": 500,
-      "size": 18,
-      "line_height": 1,
-      "case": "uppercase (by convention in copy)",
-      "source": "style.css .btn",
-      "status": "established"
-    },
-    "label": {
-      "family": "web_mono",
-      "weight": 600,
-      "size": 16,
-      "line_height": 1.4,
-      "usage": "Form labels, FAQ questions.",
-      "source": "style.css",
-      "status": "established"
-    },
-    "nav": {
-      "family": "web_mono",
-      "weight": 500,
-      "size": 36,
-      "size_mobile": 22,
-      "line_height": 1.2,
-      "color": "menu_grey",
-      "source": "style.css .site-nav a",
-      "status": "established"
-    },
-    "small": {
-      "family": "web_mono",
-      "weight": 300,
-      "size": 13,
-      "line_height": 1.5,
-      "usage": "Footer, credits.",
-      "source": "style.css .footer-inner",
-      "status": "established"
-    },
-    "caption": {
-      "family": "web_sans",
-      "weight": 400,
-      "style": "italic",
-      "size": 13.6,
-      "usage": "Image captions.",
-      "source": "style.css .img figcaption",
-      "status": "established"
-    },
-    "cta_print": {
-      "family": "print_sans",
-      "weight": 500,
-      "case": "uppercase",
-      "usage": "Text inside a red CTA block on print.",
-      "source": "free-drinks@12x.pdf",
-      "status": "established"
-    },
-    "circular_text": {
-      "family": "brand_mono",
-      "weight": 700,
-      "usage": "Text set on a circle around a central image, as on the coaster.",
-      "source": "AZ coaster PDF",
-      "status": "established (weight estimated visually)"
-    }
-  },
-  "rules": [
-    "Headlines are monospace. Body text is sans.",
-    "Bold monospace is the brand voice in type. Do not set headlines in serif, script or display fonts.",
-    "Never retype the logo in any font (README rule). The vertical COPERNICUS wordmark on the label is a separate typographic element.",
-    "Sentence case for headlines and questions. All caps is reserved for the wordmark, buttons and short CTA blocks.",
-    "Do not add new typefaces without a documented reason."
-  ]
+    "wordmark": { "family": "mono", "weight": 700, "case": "uppercase", "rotate": "90deg, reading bottom-to-top", "use": "COPERNICUS on the label strip. Not a logo." },
+    "display":  { "family": "mono", "weight": 700, "size": "clamp(40px, 7vw, 96px)", "line_height": 1.05 },
+    "h1":       { "family": "mono", "weight": 700, "size": 40, "size_mobile": 32, "line_height": 1.15 },
+    "h2":       { "family": "mono", "weight": 700, "size": 32, "size_mobile": 26, "line_height": 1.2 },
+    "h3":       { "family": "mono", "weight": 700, "size": 24, "line_height": 1.25 },
+    "question": { "family": "mono", "weight": 600, "size": 30, "size_mobile": 22, "line_height": 1.35 },
+    "body":     { "family": "sans", "weight": 400, "size": 16, "line_height": 1.5, "color": "text_grey" },
+    "button":   { "family": "sans", "weight": 500, "size": 18, "line_height": 1, "case": "uppercase" },
+    "small":    { "family": "mono", "weight": 400, "size": 13, "line_height": 1.5 }
+  }
 }

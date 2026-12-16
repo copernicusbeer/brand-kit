@@ -1,6 +1,6 @@
 # The Copernicus Beer manifest
 
-This is the manifest as published on the website ([/manifest/](https://copernicusbeer.vercel.app/manifest/)), reproduced verbatim as the brand's founding text. Do not rewrite it in derived materials. Quote it, or point to it.
+The founding text, verbatim as published on the website. Quote it or link to it. Don't rewrite it: any change is a DAO decision. Its small slips ("taste it to your friends", "fairly(er)") belong to the original. Keep them in quotes, but don't copy them into new copy.
 
 ---
 
@@ -41,19 +41,8 @@ The more people that get in touch with the decentralized possibilities, the more
 
 ---
 
-## The manifest in three lines
+## Short versions
 
-From Bas's 2026 letter to token holders. Use this when you need the manifest short:
+**Three lines** (from Bas's 2026 letter): beer as a conversation starter · shared ownership · deciding together. See [BRAND.md](BRAND.md#what-it-stands-for).
 
-1. **Beer as a conversation starter**: drink together and talk about decentralisation.
-2. **Shared ownership**: the brand is shared with a community of beer drinkers and decentralisation enthusiasts.
-3. **Deciding together**: owners can make proposals on brewing, the label, distribution and price.
-
-## The manifest in one line
-
-> What if drinking beer would make the world a better place?
-
-## Notes for editors
-
-- The manifest contains small language slips ("taste it to your friends", "fairly(er)"). They are part of the published text and part of its charm. Keep them in verbatim quotes. Don't copy them into new copy.
-- Any change to the manifest is a DAO decision. It is the one text in this kit that is not up for creative reinterpretation.
+**One line:** *What if drinking beer would make the world a better place?*

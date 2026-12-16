@@ -12,7 +12,7 @@
   @font-face { font-family: "Source Code Pro"; font-weight: 200 900; src: url("../fonts/SourceCodeVF-Upright.otf.woff2") format("woff2"); }
   @font-face { font-family: "Roboto"; font-weight: 300 700; src: url("../fonts/roboto-latin.woff2") format("woff2"); }
   @page { size: 1920px 1080px; margin: 0; }
-  :root { --ink: #000; --paper: #fff; --red: #DE300D; --maroon: #470E0E; --grey: #737373; --mono: "Source Code Pro", "Roboto Mono", ui-monospace, monospace; --sans: Roboto, "Helvetica Neue", Arial, sans-serif; }
+  :root { --ink: #000; --paper: #fff; --red: #DE300D; --grey: #737373; --mono: "Source Code Pro", ui-monospace, monospace; --sans: Roboto, "Helvetica Neue", Arial, sans-serif; }
   * { box-sizing: border-box; }
   body { margin: 0; background: #e3e3e3; }
   .slide { position: relative; width: 1920px; height: 1080px; margin: 40px auto; padding: 120px 160px; background: var(--paper); color: var(--ink); overflow: hidden; break-after: page; font: 400 34px/1.5 var(--sans); }
@@ -28,7 +28,7 @@
   .statement h2 em { font-style: normal; color: var(--red); }
   /* content */
   .content { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
-  .content h2 { font-size: 64px; line-height: 1.15; color: var(--maroon); margin-bottom: 40px; }
+  .content h2 { font-size: 64px; line-height: 1.15; color: var(--ink); margin-bottom: 40px; }
   .content p { color: var(--grey); margin: 0 0 24px; }
   .content img { width: 100%; height: 760px; object-fit: cover; }
   /* closing */

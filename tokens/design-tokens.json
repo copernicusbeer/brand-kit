@@ -1,153 +1,62 @@
 {
-  "$schema_note": "Copernicus Beer design tokens for layout and components. Colours reference tokens/colors.json, type styles reference tokens/typography.json. Values come from the current website stylesheet unless marked as a proposal.",
-  "version": "1.0.0",
-  "updated": "2026-12-15",
-  "color_refs": {
-    "background": "colors.core.paper",
-    "text": "colors.neutrals.text_grey",
-    "heading": "colors.core.maroon",
-    "ink": "colors.core.ink",
-    "accent": "colors.core.web_red",
-    "accent_print": "colors.core.coupon_red",
-    "link": "colors.functional.link",
-    "border": "colors.neutrals.line"
+  "$description": "Copernicus Beer layout and component tokens. Colour names refer to tokens/colors.json, type styles to tokens/typography.json. Usage: STYLE.md.",
+  "version": "1.1.0",
+  "updated": "2026-12-16",
+  "roles": {
+    "background": "paper",
+    "text": "text_grey",
+    "heading": "ink",
+    "accent": "web_red",
+    "accent_print": "coupon_red",
+    "border": "silver",
+    "panel": "silver"
   },
   "layout": {
-    "content_max_width": {
-      "value": "800px",
-      "source": "style.css --max",
-      "status": "established"
-    },
-    "gutter": {
-      "value": "20px",
-      "mobile": "16px",
-      "source": "style.css --gutter",
-      "status": "established"
-    },
-    "section_gap": {
-      "value": "30px",
-      "source": "style.css .sec",
-      "status": "established"
-    },
-    "stack_gap": {
-      "value": "20px",
-      "source": "style.css",
-      "status": "established"
-    },
-    "grid_gap": {
-      "value": "20px",
-      "source": "style.css .cols, .tiles",
-      "status": "established"
-    },
-    "breakpoints": {
-      "tablet": "1024px",
-      "mobile": "767px",
-      "source": "style.css",
-      "status": "established"
-    },
-    "alignment": {
-      "value": "Centred, single column, lots of white space. The product or logo sits centred.",
-      "status": "established (observed)"
-    }
+    "reading_width": "800px",
+    "gutter": "20px",
+    "gutter_mobile": "16px",
+    "alignment": "Centred, one focal point, generous white space",
+    "breakpoints": { "tablet": "1024px", "mobile": "767px" }
   },
-  "spacing_scale": {
-    "note": "Observed values on the website, rounded to a simple scale. Proposal for new work.",
-    "status": "proposal",
-    "xs": "4px",
-    "s": "8px",
-    "m": "12px",
-    "base": "20px",
-    "l": "30px",
-    "xl": "40px",
-    "xxl": "60px"
-  },
+  "spacing": { "xs": "4px", "s": "8px", "m": "12px", "base": "20px", "l": "30px", "xl": "40px", "xxl": "60px" },
   "radius": {
-    "button": {
-      "value": "5px",
-      "source": "style.css .btn",
-      "status": "established"
-    },
-    "input": {
-      "value": "3px",
-      "source": "style.css",
-      "status": "established"
-    },
-    "print_cta": {
-      "value": "≈ 2 mm (visual)",
-      "source": "free-drinks@12x.pdf",
-      "status": "sampled"
-    },
-    "logo": {
-      "value": "50% (circle)",
-      "note": "The logo, coaster and caps are circles. Rectangles stay square-cornered; circles stay circles.",
-      "status": "established"
-    }
+    "button": "5px",
+    "input": "3px",
+    "circle": "50%",
+    "note": "Circles stay circles. Other shapes have square corners or a 5px radius."
   },
   "border": {
-    "hairline": "1px solid #D6D6D6",
-    "info_box": "2px solid #54595F",
-    "rule": "1px solid #54595F",
-    "status": "established"
+    "hairline": "1px solid #E3E3E3",
+    "info_box": "2px solid #54595F"
   },
   "shadow": {
-    "popup": "2px 8px 23px 3px rgba(0,0,0,.2)",
-    "menu": "0 12px 24px rgba(0,0,0,.06)",
-    "note": "Shadows only for floating UI. Never on the logo.",
-    "status": "established"
+    "floating": "0 12px 24px rgba(0,0,0,.08)",
+    "note": "Only for floating UI such as menus. Never on the logo."
   },
   "motion": {
-    "button_transition": "background-color .2s",
-    "headline_circle": "A hand-drawn red circle drawn around one highlighted word, 9.2s loop.",
-    "qr_label_scroll": "On QR pages the label strip slides behind a transparent bottle window as you scroll.",
-    "reduced_motion": "All animation off under prefers-reduced-motion.",
-    "status": "established"
+    "button": "background-color .2s",
+    "reduced_motion": "Turn all animation off under prefers-reduced-motion."
   },
   "components": {
     "button": {
-      "background": "#DE300D",
-      "color": "#FFFFFF",
-      "hover_background": "#000000",
-      "padding": "20px 40px",
-      "radius": "5px",
-      "font": "500 18px/1 Roboto",
-      "case": "uppercase copy",
-      "examples": [
-        "DRINK HERE",
-        "LET'S DRINK TO THAT!",
-        "ORDER NOW",
-        "YES, I WILL JOIN!",
-        "BOOK A SPOT"
-      ],
-      "source": "style.css .btn",
-      "status": "established"
+      "background": "web_red", "color": "paper", "hover_background": "ink",
+      "padding": "20px 40px", "radius": "5px", "type": "button",
+      "copy": ["DRINK HERE", "LET'S DRINK TO THAT!", "ORDER NOW", "YES, I WILL JOIN!"]
     },
     "qr_info_box": {
-      "border": "2px solid #54595F",
-      "padding": "20px 22px",
-      "heading": "600 19px Roboto Mono, maroon",
-      "body": "600 16px/1.5 Roboto Mono",
-      "usage": "The 'What if drinking beer would make the world a better place?' box at the end of each QR page.",
-      "source": "style.css .qr-box",
-      "status": "established"
-    },
-    "price_list": {
-      "pattern": "Name ······ price, dotted leader in maroon, mono 600 19px",
-      "source": "style.css .price-list",
-      "status": "established"
+      "border": "2px solid #54595F", "padding": "20px 22px", "type": "question",
+      "use": "The 'What if drinking beer…' box at the end of each QR page"
     },
     "highlight_circle": {
-      "pattern": "Red (#DE300D) hand-drawn ellipse around one key word in a headline, stroke 6px.",
-      "source": "style.css .hl",
-      "status": "established"
+      "stroke": "web_red", "stroke_width": "6px",
+      "use": "Hand-drawn ellipse around one key word in a headline. One per composition."
     },
-    "cta_block": {
-      "background": "#470E0E",
-      "color": "#FFFFFF",
-      "text": "mono 600, centred, white",
-      "variant": "Dark photo background with brightness(.55) overlay.",
-      "source": "style.css .cta",
-      "status": "established",
-      "usage": "Full-width call-to-action band, often on a darkened photo."
+    "photo_band": {
+      "overlay": "photo at brightness 0.45-0.55", "color": "paper", "type": "h2",
+      "use": "Full-width call to action on a darkened real photo"
+    },
+    "price_list": {
+      "pattern": "Name ······ price, dotted leader, mono 600"
     }
   }
 }

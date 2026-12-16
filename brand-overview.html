@@ -8,7 +8,6 @@
 <link rel="icon" href="assets/logos/Copernicus%20Logo.png">
 <style>
   @font-face { font-family: "Source Code Pro"; font-style: normal; font-weight: 200 900; font-display: swap; src: url("assets/fonts/SourceCodeVF-Upright.otf.woff2") format("woff2"); }
-  @font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 100 700; font-display: swap; src: url("assets/fonts/roboto-mono-latin.woff2") format("woff2"); }
   @font-face { font-family: "Roboto"; font-style: normal; font-weight: 300 700; font-display: swap; src: url("assets/fonts/roboto-latin.woff2") format("woff2"); }
 
   :root {
@@ -19,12 +18,11 @@
     --maroon: #470E0E;
     --text: #737373;
     --slate: #54595F;
-    --line: #D6D6D6;
+    --line: #E3E3E3;
     --silver: #E3E3E3;
     --silver-l: #EBEBEB;
     --silver-d: #BABABA;
-    --mono: "Source Code Pro", "Roboto Mono", ui-monospace, Menlo, Consolas, monospace;
-    --webmono: "Roboto Mono", "Source Code Pro", ui-monospace, Menlo, monospace;
+    --mono: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
     --sans: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     --max: 1120px;
     --gutter: 32px;
@@ -38,18 +36,18 @@
   :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
   h1, h2, h3, h4 { font-family: var(--mono); font-weight: 700; color: var(--ink); line-height: 1.15; margin: 0 0 16px; overflow-wrap: break-word; }
   p { margin: 0 0 14px; }
-  code { font: 500 .9em/1 var(--webmono); color: var(--ink); background: #f3f3f3; padding: 2px 5px; border-radius: 3px; }
+  code { font: 500 .9em/1 var(--mono); color: var(--ink); background: #EBEBEB; padding: 2px 5px; border-radius: 3px; }
   .wrap { width: 100%; max-width: calc(var(--max) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 
   /* ---------- header ---------- */
   .top { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
   .top .wrap { display: flex; align-items: center; gap: 24px; min-height: 60px; }
-  .brand { display: flex; align-items: center; gap: 10px; flex: none; font: 600 17px/1 var(--webmono); color: #3A3A3A; text-transform: uppercase; text-decoration: none; }
+  .brand { display: flex; align-items: center; gap: 10px; flex: none; font: 600 17px/1 var(--mono); color: var(--ink); text-transform: uppercase; text-decoration: none; }
   .brand img { width: 32px; height: 32px; }
   .nav { display: flex; gap: 4px; margin: 0 0 0 auto; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; min-width: 0; }
   .nav::-webkit-scrollbar { display: none; }
-  .nav a { display: block; padding: 8px 10px; font: 500 14px/1 var(--webmono); color: var(--slate); text-decoration: none; white-space: nowrap; border-radius: 4px; }
-  .nav a:hover { color: var(--red); background: #f6f6f6; }
+  .nav a { display: block; padding: 8px 10px; font: 500 14px/1 var(--mono); color: var(--slate); text-decoration: none; white-space: nowrap; border-radius: 4px; }
+  .nav a:hover { color: var(--red); background: #EBEBEB; }
 
   /* ---------- hero ---------- */
   .hero { display: grid; grid-template-columns: 120px 1fr; min-height: min(88vh, 820px); border-bottom: 1px solid var(--line); }
@@ -57,7 +55,7 @@
   .strip img { width: 64px; height: 64px; }
   .wordmark { writing-mode: vertical-rl; transform: rotate(180deg); margin: 0; font: 800 68px/1 var(--mono); color: var(--ink); letter-spacing: 2px; }
   .hero-body { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 48px; padding: 64px var(--gutter) 64px 64px; max-width: calc(var(--max) + 64px); }
-  .eyebrow { font: 600 13px/1.4 var(--webmono); text-transform: uppercase; letter-spacing: 1.5px; color: var(--red); margin-bottom: 18px; }
+  .eyebrow { font: 600 13px/1.4 var(--mono); text-transform: uppercase; letter-spacing: 1.5px; color: var(--red); margin-bottom: 18px; }
   .hero h1 { font-size: clamp(42px, 6.4vw, 84px); letter-spacing: -1.6px; line-height: 1.08; margin-bottom: 28px; }
   .hero .lead { font: 600 clamp(18px, 2vw, 22px)/1.5 var(--mono); color: var(--slate); max-width: 34ch; }
   .hero-logo { justify-self: center; width: min(100%, 420px); }
@@ -66,15 +64,15 @@
   /* ---------- sections ---------- */
   section.sec { padding: 96px 0; border-bottom: 1px solid var(--line); }
   .sec-head { display: grid; grid-template-columns: 120px 1fr; gap: 24px; margin-bottom: 48px; }
-  .sec-num { font: 300 15px/1.9 var(--webmono); color: var(--red); }
+  .sec-num { font: 300 15px/1.9 var(--mono); color: var(--red); }
   .sec-head h2 { font-size: clamp(32px, 4.4vw, 52px); letter-spacing: -1px; margin-bottom: 12px; }
   .sec-head p { max-width: 62ch; font-size: 17px; }
   .sub { font: 700 20px/1.3 var(--mono); color: var(--ink); margin: 56px 0 20px; }
   .note { font-size: 14px; color: var(--slate); }
-  .chip { display: inline-block; padding: 3px 8px; border-radius: 999px; font: 600 11px/1.4 var(--webmono); text-transform: uppercase; letter-spacing: .6px; background: #f1f1f1; color: var(--slate); }
-  .chip.exact { background: #eaf3ec; color: #2f5d3a; }
-  .chip.sampled, .chip.converted { background: #fbf0e6; color: #7a4a16; }
-  .chip.proposal { background: #fde9e5; color: #9b2309; }
+  .chip { display: inline-block; padding: 3px 8px; border-radius: 999px; font: 600 11px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .6px; background: #EBEBEB; color: var(--slate); }
+  .chip.exact { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  .chip.sampled, .chip.converted { background: var(--silver); color: var(--ink); }
+  .chip.proposal { background: var(--paper); color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
   .grid { display: grid; gap: 24px; }
   .g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -87,7 +85,7 @@
   .question-xl { font: 700 clamp(28px, 4vw, 48px)/1.2 var(--mono); color: var(--ink); max-width: 22ch; margin: 0 0 40px; }
   .three { counter-reset: three; }
   .three .card { position: relative; padding-top: 56px; }
-  .three .card::before { counter-increment: three; content: "0" counter(three); position: absolute; top: 20px; left: 24px; font: 300 14px var(--webmono); color: var(--red); }
+  .three .card::before { counter-increment: three; content: "0" counter(three); position: absolute; top: 20px; left: 24px; font: 300 14px var(--mono); color: var(--red); }
   .values { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
   .values li { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); }
   .values b { display: block; font: 700 17px/1.3 var(--mono); color: var(--ink); margin-bottom: 4px; }
@@ -106,18 +104,18 @@
   .on-photo { background-position: 50% 0; background-size: 240%; }
   .on-photo::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.6); }
   .on-photo img { position: relative; }
-  .tile-cap { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-top: 10px; font: 600 14px/1.4 var(--webmono); color: var(--ink); }
+  .tile-cap { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-top: 10px; font: 600 14px/1.4 var(--mono); color: var(--ink); }
   .tile-cap span { font: 400 13px/1.4 var(--sans); color: var(--text); text-align: right; }
   .clearspace { position: relative; aspect-ratio: 1; max-width: 360px; background:
       repeating-linear-gradient(45deg, rgba(222,48,13,.09) 0 6px, transparent 6px 12px); border: 1px dashed var(--red); padding: 16.67%; }
   .clearspace img { background: #fff; outline: 1px dashed var(--slate); border-radius: 50%; }
-  .clearspace .lbl { position: absolute; font: 600 12px var(--webmono); color: var(--red); }
+  .clearspace .lbl { position: absolute; font: 600 12px var(--mono); color: var(--red); }
   .clearspace .t { top: 6%; left: 50%; transform: translateX(-50%); }
   .clearspace .l { left: 3%; top: 50%; transform: translateY(-50%); }
   .files { width: 100%; border-collapse: collapse; font-size: 14px; }
   .files th, .files td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-  .files th { font: 600 12px/1.4 var(--webmono); text-transform: uppercase; letter-spacing: .5px; color: var(--slate); }
-  .files td:first-child { font-family: var(--webmono); color: var(--ink); }
+  .files th { font: 600 12px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .5px; color: var(--slate); }
+  .files td:first-child { font-family: var(--mono); color: var(--ink); }
   .table-scroll { overflow-x: auto; }
   .dont .stage { background: #fff; border: 1px solid var(--line); }
   .dont .tile-cap { color: var(--red); }
@@ -137,10 +135,10 @@
   /* ---------- colour ---------- */
   .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; }
   .swatch { border: 1px solid var(--line); min-width: 0; }
-  .swatch .chipc { height: 140px; display: flex; align-items: flex-end; justify-content: space-between; padding: 12px; font: 600 12px var(--webmono); }
+  .swatch .chipc { height: 140px; display: flex; align-items: flex-end; justify-content: space-between; padding: 12px; font: 600 12px var(--mono); }
   .swatch .meta { padding: 16px; }
   .swatch h3 { font-size: 17px; margin-bottom: 6px; }
-  .swatch dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0 0 10px; font: 400 13px/1.5 var(--webmono); }
+  .swatch dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0 0 10px; font: 400 13px/1.5 var(--mono); }
   .swatch dt { color: var(--slate); }
   .swatch dd { margin: 0; color: var(--ink); }
   .swatch p { font-size: 13px; margin: 0 0 10px; }
@@ -156,14 +154,12 @@
   .weights { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 22px; color: var(--ink); margin-bottom: 14px; }
   .scale { width: 100%; border-collapse: collapse; }
   .scale td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
-  .scale td:first-child { width: 150px; font: 500 12px/1.4 var(--webmono); color: var(--slate); text-transform: uppercase; letter-spacing: .5px; }
-  .scale .s-h1 { font: 600 40px/1.2 var(--webmono); color: var(--maroon); }
-  .scale .s-h2 { font: 600 32px/1.2 var(--webmono); color: var(--maroon); }
-  .scale .s-h3 { font: 600 28px/1.2 var(--webmono); color: var(--maroon); }
-  .scale .s-lead { font: 600 24px/1.5 var(--webmono); color: var(--ink); }
-  .scale .s-q { font: 600 30px/1.5 var(--webmono); color: var(--text); }
+  .scale td:first-child { width: 150px; font: 500 12px/1.4 var(--mono); color: var(--slate); text-transform: uppercase; letter-spacing: .5px; }
+  .scale .s-h1 { font: 700 40px/1.15 var(--mono); color: var(--ink); letter-spacing: -.03em; }
+  .scale .s-h2 { font: 700 32px/1.2 var(--mono); color: var(--ink); letter-spacing: -.03em; }
+  .scale .s-q { font: 600 30px/1.35 var(--mono); color: var(--ink); }
   .scale .s-body { font: 400 16px/1.5 var(--sans); color: var(--text); max-width: 60ch; }
-  .scale .s-small { font: 300 13px/1.5 var(--webmono); color: var(--text); }
+  .scale .s-small { font: 400 13px/1.5 var(--mono); color: var(--text); }
 
   /* ---------- elements ---------- */
   .btn { display: inline-block; padding: 20px 40px; border: 0; border-radius: 5px; background: var(--red); color: #fff; font: 500 18px/1 var(--sans); text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background-color .2s; }
@@ -171,8 +167,8 @@
   .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
   .btn.ghost:hover { background: var(--ink); color: #fff; }
   .qr-box { padding: 20px 22px; border: 2px solid var(--slate); }
-  .qr-box h4 { margin: 0 0 10px; font: 600 19px/1.3 var(--webmono); color: var(--maroon); }
-  .qr-box p { margin: 0; font: 600 16px/1.5 var(--webmono); color: var(--text); }
+  .qr-box h4 { margin: 0 0 10px; font: 700 19px/1.3 var(--mono); color: var(--ink); }
+  .qr-box p { margin: 0; font: 600 16px/1.5 var(--mono); color: var(--text); }
   .qr-box a { text-decoration: underline; color: var(--text); }
   .hl-demo { font: 700 clamp(30px, 4.6vw, 56px)/1.2 var(--mono); color: var(--slate); margin: 0; }
   .hl { position: relative; display: inline-block; color: var(--slate); }
@@ -183,10 +179,10 @@
   .coaster img { position: absolute; left: 50%; top: 50%; width: 36%; transform: translate(-50%, -50%); }
   .price-list { list-style: none; margin: 0; padding: 0; }
   .price-list li + li { margin-top: 16px; }
-  .pl-head { display: flex; align-items: baseline; gap: 6px; font: 600 19px/1.5 var(--webmono); color: var(--maroon); }
-  .pl-sep { flex: 1 1 auto; min-width: 12px; border-bottom: 2px dotted var(--maroon); }
+  .pl-head { display: flex; align-items: baseline; gap: 6px; font: 600 19px/1.5 var(--mono); color: var(--ink); }
+  .pl-sep { flex: 1 1 auto; min-width: 12px; border-bottom: 2px dotted var(--ink); }
   .pl-desc { margin: 2px 0 0; font-size: 14px; }
-  .cta-band { position: relative; isolation: isolate; padding: 64px 28px; color: #fff; text-align: center; font: 600 17px/1.5 var(--webmono); overflow: hidden; }
+  .cta-band { position: relative; isolation: isolate; padding: 64px 28px; color: #fff; text-align: center; font: 600 17px/1.5 var(--mono); overflow: hidden; }
   .cta-band img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; filter: brightness(.45); }
   .cta-band h3 { color: #fff; font-size: clamp(24px, 3vw, 34px); }
   .qr-grid { background: url("assets/examples/label-qr-grid.webp") center / contain no-repeat; aspect-ratio: 1110 / 740; }
@@ -199,11 +195,11 @@
   .photos .w3 { grid-column: span 3; }
   .photos .contain img { object-fit: contain; background: #fff; border: 1px solid var(--line); }
   figcaption { margin-top: 6px; font-size: 13px; color: var(--text); }
-  figcaption b { color: var(--ink); font-family: var(--webmono); font-weight: 600; }
+  figcaption b { color: var(--ink); font-family: var(--mono); font-weight: 600; }
   .dodont { list-style: none; padding: 0; margin: 0; }
   .dodont li { padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid var(--line); }
   .dodont li::before { position: absolute; left: 0; top: 8px; font: 700 15px var(--sans); }
-  .dodont.do li::before { content: "✓"; color: #2f5d3a; }
+  .dodont.do li::before { content: "✓"; color: var(--ink); }
   .dodont.dont li::before { content: "✗"; color: var(--red); }
 
   /* ---------- voice ---------- */
@@ -212,8 +208,8 @@
   .say { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); }
   .say > div { padding: 22px; min-width: 0; }
   .say > div + div { border-left: 1px solid var(--line); }
-  .say .lab { font: 600 12px/1 var(--webmono); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 10px; }
-  .say .good .lab { color: #2f5d3a; }
+  .say .lab { font: 600 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 10px; }
+  .say .good .lab { color: var(--ink); }
   .say .bad .lab { color: var(--red); }
   .say .good p { font: 600 18px/1.45 var(--mono); color: var(--ink); margin: 0; }
   .say .bad p { font: 400 16px/1.5 var(--sans); color: var(--text); margin: 0; text-decoration: line-through; text-decoration-color: rgba(222,48,13,.55); }
@@ -224,7 +220,7 @@
 
   /* ---------- applications ---------- */
   .apps figure { margin: 0; min-width: 0; }
-  .apps .frame { background: #f6f6f6; display: grid; place-items: center; padding: 20px; aspect-ratio: 4 / 3; }
+  .apps .frame { background: #EBEBEB; display: grid; place-items: center; padding: 20px; aspect-ratio: 4 / 3; }
   .apps .frame { position: relative; overflow: hidden; }
   .apps .frame img { position: absolute; inset: 16px; width: calc(100% - 32px); height: calc(100% - 32px); object-fit: contain; }
 
@@ -232,17 +228,17 @@
   .ai-files { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
   .ai-files a { display: block; height: 100%; padding: 18px; border: 1px solid var(--line); text-decoration: none; }
   .ai-files a:hover { border-color: var(--red); color: inherit; }
-  .ai-files b { display: block; font: 600 15px/1.3 var(--webmono); color: var(--ink); margin-bottom: 4px; }
+  .ai-files b { display: block; font: 600 15px/1.3 var(--mono); color: var(--ink); margin-bottom: 4px; }
   .ai-files span { font-size: 14px; }
   .prompt { position: relative; margin-top: 32px; }
-  .prompt pre { margin: 0; max-height: 380px; overflow: auto; padding: 24px; background: #111; color: #eaeaea; font: 400 13px/1.6 var(--webmono); white-space: pre-wrap; word-break: break-word; }
+  .prompt pre { margin: 0; max-height: 380px; overflow: auto; padding: 24px; background: #111; color: #eaeaea; font: 400 13px/1.6 var(--mono); white-space: pre-wrap; word-break: break-word; }
   .prompt .btn { position: absolute; top: 12px; right: 12px; padding: 10px 16px; font-size: 13px; }
 
   /* ---------- footer ---------- */
   footer { padding: 80px 0 48px; text-align: center; }
   footer .big { font: 700 clamp(26px, 4vw, 46px)/1.2 var(--mono); color: var(--ink); margin: 20px 0 24px; }
   footer img { width: 96px; margin: 0 auto; }
-  footer .small { font: 300 13px/1.6 var(--webmono); }
+  footer .small { font: 300 13px/1.6 var(--mono); }
 
   /* ---------- responsive ---------- */
   @media (max-width: 960px) {
@@ -270,7 +266,7 @@
     .brand span { display: none; }
     .btn { padding: 18px 28px; font-size: 16px; }
     .scale td:first-child { width: 90px; }
-    .scale .s-h1 { font-size: 32px; } .scale .s-h2 { font-size: 25.6px; } .scale .s-q { font-size: 20.8px; } .scale .s-lead { font-size: 19.2px; }
+    .scale .s-h1 { font-size: 32px; } .scale .s-h2 { font-size: 26px; } .scale .s-q { font-size: 22px; }
     .tile-cap { flex-direction: column; gap: 2px; }
     .tile-cap span { text-align: left; }
   }
@@ -314,7 +310,7 @@
   </div>
   <div class="hero-body">
     <div>
-      <p class="eyebrow">Brandkit · v1.0 · December 2026</p>
+      <p class="eyebrow">Brandkit · v1.1 · December 2026</p>
       <h1>Cheers to Copernicus. Huzzah!</h1>
       <p class="lead">What if drinking beer would make the world a better place? This is how Copernicus Beer looks, sounds and works.</p>
       <div class="btns">
@@ -441,31 +437,22 @@
     <h3 class="sub">Core</h3>
     <div class="swatches">
       <div class="swatch"><div class="chipc" style="background:#000000;color:#fff"><span>#000000</span><span>21.0:1 on white</span></div><div class="meta"><h3>Ink</h3><dl><dt>HEX</dt><dd>#000000</dd><dt>RGB</dt><dd>0 0 0</dd><dt>CMYK</dt><dd>0/0/0/100</dd></dl><p>Wordmark, headlines, QR codes, body text on print. The label, coupon and coaster are essentially black on white/silver.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch"><div class="chipc" style="background:#FFFFFF;color:#000" style="box-shadow:inset 0 0 0 1px #D6D6D6"><span>#FFFFFF</span><span>1.0:1 on white</span></div><div class="meta"><h3>Paper</h3><dl><dt>HEX</dt><dd>#FFFFFF</dd><dt>RGB</dt><dd>255 255 255</dd><dt>CMYK</dt><dd>0/0/0/0</dd></dl><p>Default background for every application. Generous white space.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch"><div class="chipc" style="background:#C81F21;color:#fff"><span>#C81F21</span><span>5.72:1 on white</span></div><div class="meta"><h3>Cap Red</h3><dl><dt>HEX</dt><dd>#C81F21</dd><dt>RGB</dt><dd>200 31 33</dd></dl><p>The red of the bottle cap on Copernicus&#x27; head: the only colour in the logo. Use as the signature accent, sparingly.</p><span class="chip sampled">sampled</span></div></div>
-      <div class="swatch"><div class="chipc" style="background:#EF3436;color:#000"><span>#EF3436</span><span>4.03:1 on white</span></div><div class="meta"><h3>Coupon Red</h3><dl><dt>HEX</dt><dd>#EF3436</dd><dt>RGB</dt><dd>239 52 54</dd><dt>CMYK</dt><dd>0/87/82/0</dd></dl><p>Red call-to-action block on the &#x27;Drink a Copernicus for free&#x27; coupon. Print reference for red surfaces.</p><span class="chip converted">converted</span></div></div>
-      <div class="swatch"><div class="chipc" style="background:#DE300D;color:#fff"><span>#DE300D</span><span>4.63:1 on white</span></div><div class="meta"><h3>Web Red</h3><dl><dt>HEX</dt><dd>#DE300D</dd><dt>RGB</dt><dd>222 48 13</dd></dl><p>Buttons, hover states, highlighted words and #QR titles on the website. Default red for screens.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch"><div class="chipc" style="background:#470E0E;color:#fff"><span>#470E0E</span><span>15.71:1 on white</span></div><div class="meta"><h3>Maroon</h3><dl><dt>HEX</dt><dd>#470E0E</dd><dt>RGB</dt><dd>71 14 14</dd></dl><p>Headings on the website. Close to the deepest shadow of the cap (#571318).</p><span class="chip exact">exact</span></div></div>
+      <div class="swatch"><div class="chipc" style="background:#FFFFFF;color:#000;box-shadow:inset 0 0 0 1px #E3E3E3"><span>#FFFFFF</span><span>1.0:1 on white</span></div><div class="meta"><h3>Paper</h3><dl><dt>HEX</dt><dd>#FFFFFF</dd><dt>RGB</dt><dd>255 255 255</dd><dt>CMYK</dt><dd>0/0/0/0</dd></dl><p>Default background for every application. Generous white space.</p><span class="chip exact">exact</span></div></div>
+      <div class="swatch"><div class="chipc" style="background:#C81F21;color:#fff"><span>#C81F21</span><span>5.72:1 on white</span></div><div class="meta"><h3>Cap Red</h3><dl><dt>HEX</dt><dd>#C81F21</dd><dt>RGB</dt><dd>200 31 33</dd></dl><p>The cap in the logo artwork. Belongs to the logo: don&#x27;t pick it for type or fills.</p><span class="chip sampled">sampled</span></div></div>
+      <div class="swatch"><div class="chipc" style="background:#EF3436;color:#000"><span>#EF3436</span><span>4.03:1 on white</span></div><div class="meta"><h3>Coupon Red</h3><dl><dt>HEX</dt><dd>#EF3436</dd><dt>RGB</dt><dd>239 52 54</dd><dt>CMYK</dt><dd>0/87/82/0</dd></dl><p>The red in print, from the coupon&#x27;s CTA block. White text only when large or bold.</p><span class="chip converted">converted</span></div></div>
+      <div class="swatch"><div class="chipc" style="background:#DE300D;color:#fff"><span>#DE300D</span><span>4.63:1 on white</span></div><div class="meta"><h3>Web Red</h3><dl><dt>HEX</dt><dd>#DE300D</dd><dt>RGB</dt><dd>222 48 13</dd></dl><p>The red on screen: buttons, highlighted words, #QR titles.</p><span class="chip exact">exact</span></div></div>
+      <div class="swatch"><div class="chipc" style="background:#470E0E;color:#fff"><span>#470E0E</span><span>15.71:1 on white</span></div><div class="meta"><h3>Maroon</h3><dl><dt>HEX</dt><dd>#470E0E</dd><dt>RGB</dt><dd>71 14 14</dd></dl><p>Optional deep red for large dark areas. From the 2022 website theme.</p><span class="chip exact">exact</span></div></div>
     </div>
 
     <h3 class="sub">Neutrals</h3>
     <div class="swatches">
-      <div class="swatch small"><div class="chipc" style="background:#EBEBEB;color:#000" style="box-shadow:inset 0 0 0 1px #D6D6D6"><span>#EBEBEB</span><span>1.19:1 on white</span></div><div class="meta"><h3>Label Silver (light)</h3><dl><dt>HEX</dt><dd>#EBEBEB</dd><dt>RGB</dt><dd>235 235 235</dd></dl><p>Lightest part of the metallic/silver label background.</p><span class="chip sampled">sampled</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#E3E3E3;color:#000"><span>#E3E3E3</span><span>1.28:1 on white</span></div><div class="meta"><h3>Label Silver</h3><dl><dt>HEX</dt><dd>#E3E3E3</dd><dt>RGB</dt><dd>227 227 227</dd></dl><p>Base tone of the silver label gradient. Use a soft silver gradient, never a colour gradient.</p><span class="chip sampled">sampled</span></div></div>
+      <div class="swatch small"><div class="chipc" style="background:#EBEBEB;color:#000;box-shadow:inset 0 0 0 1px #E3E3E3"><span>#EBEBEB</span><span>1.19:1 on white</span></div><div class="meta"><h3>Label Silver (light)</h3><dl><dt>HEX</dt><dd>#EBEBEB</dd><dt>RGB</dt><dd>235 235 235</dd></dl><p>Lightest part of the metallic/silver label background.</p><span class="chip sampled">sampled</span></div></div>
+      <div class="swatch small"><div class="chipc" style="background:#E3E3E3;color:#000"><span>#E3E3E3</span><span>1.28:1 on white</span></div><div class="meta"><h3>Label Silver</h3><dl><dt>HEX</dt><dd>#E3E3E3</dd><dt>RGB</dt><dd>227 227 227</dd></dl><p>Label background, quiet panels, hairlines. The silver gradient is the only gradient.</p><span class="chip sampled">sampled</span></div></div>
       <div class="swatch small"><div class="chipc" style="background:#BABABA;color:#000"><span>#BABABA</span><span>1.94:1 on white</span></div><div class="meta"><h3>Label Silver (shade)</h3><dl><dt>HEX</dt><dd>#BABABA</dd><dt>RGB</dt><dd>186 186 186</dd></dl><p>Darkest band of the label&#x27;s metallic sheen.</p><span class="chip sampled">sampled</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#F5F5F5;color:#000" style="box-shadow:inset 0 0 0 1px #D6D6D6"><span>#F5F5F5</span><span>1.09:1 on white</span></div><div class="meta"><h3>Logo Disc</h3><dl><dt>HEX</dt><dd>#F5F5F5</dd><dt>RGB</dt><dd>245 245 245</dd></dl><p>Light grey of the disc behind the portrait.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#737373;color:#fff"><span>#737373</span><span>4.74:1 on white</span></div><div class="meta"><h3>Text Grey</h3><dl><dt>HEX</dt><dd>#737373</dd><dt>RGB</dt><dd>115 115 115</dd></dl><p>Body copy on the website.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#54595F;color:#fff"><span>#54595F</span><span>7.07:1 on white</span></div><div class="meta"><h3>Slate</h3><dl><dt>HEX</dt><dd>#54595F</dd><dt>RGB</dt><dd>84 89 95</dd></dl><p>Secondary text, strong text, borders of the QR info box, rules.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#BBB7B7;color:#000"><span>#BBB7B7</span><span>1.99:1 on white</span></div><div class="meta"><h3>Menu Grey</h3><dl><dt>HEX</dt><dd>#BBB7B7</dd><dt>RGB</dt><dd>187 183 183</dd></dl><p>Inactive menu items (large text only; low contrast).</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#3A3A3A;color:#fff"><span>#3A3A3A</span><span>11.37:1 on white</span></div><div class="meta"><h3>Wordmark Grey</h3><dl><dt>HEX</dt><dd>#3A3A3A</dd><dt>RGB</dt><dd>58 58 58</dd></dl><p>Text wordmark &#x27;COPERNICUS BEER&#x27; in the website header.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#F3F3F3;color:#000" style="box-shadow:inset 0 0 0 1px #D6D6D6"><span>#F3F3F3</span><span>1.11:1 on white</span></div><div class="meta"><h3>Field</h3><dl><dt>HEX</dt><dd>#F3F3F3</dd><dt>RGB</dt><dd>243 243 243</dd></dl><p>Form field background in pop-ups.</p><span class="chip exact">exact</span></div></div>
-      <div class="swatch small"><div class="chipc" style="background:#D6D6D6;color:#000"><span>#D6D6D6</span><span>1.45:1 on white</span></div><div class="meta"><h3>Line</h3><dl><dt>HEX</dt><dd>#D6D6D6</dd><dt>RGB</dt><dd>214 214 214</dd></dl><p>Hairlines, table and FAQ dividers.</p><span class="chip exact">exact</span></div></div>
+      <div class="swatch small"><div class="chipc" style="background:#737373;color:#fff"><span>#737373</span><span>4.74:1 on white</span></div><div class="meta"><h3>Text Grey</h3><dl><dt>HEX</dt><dd>#737373</dd><dt>RGB</dt><dd>115 115 115</dd></dl><p>Body text on screen.</p><span class="chip exact">exact</span></div></div>
+      <div class="swatch small"><div class="chipc" style="background:#54595F;color:#fff"><span>#54595F</span><span>7.07:1 on white</span></div><div class="meta"><h3>Slate</h3><dl><dt>HEX</dt><dd>#54595F</dd><dt>RGB</dt><dd>84 89 95</dd></dl><p>Secondary text and borders.</p><span class="chip exact">exact</span></div></div>
     </div>
 
-    <h3 class="sub">Functional</h3>
-    <div class="swatches">
-      <div class="swatch small"><div class="chipc" style="background:#CC3366;color:#fff"><span>#CC3366</span><span>4.96:1 on white</span></div><div class="meta"><h3>Link Pink</h3><dl><dt>HEX</dt><dd>#CC3366</dd><dt>RGB</dt><dd>204 51 102</dd></dl><p>Inline text links on the website (inherited from the Elementor kit).</p><span class="chip exact">exact</span></div></div>
-    </div>
     <p class="note" style="margin-top:24px">Three reds exist in the sources: Cap Red (logo), Coupon Red (print) and Web Red (website). Use one per composition: Web Red on screen, Coupon Red in print. Unifying them is an <a href="references/open-questions.md">open question</a>.</p>
   </div>
 </section>
@@ -482,17 +469,10 @@
     </div>
 
     <div class="specimen">
-      <div class="head"><h3 class="name" style="font-family:'Source Code Pro',monospace">Source Code Pro</h3><span class="chip exact">original artwork · brand mono</span></div>
+      <div class="head"><h3 class="name" style="font-family:'Source Code Pro',monospace">Source Code Pro</h3><span class="chip exact">headlines · wordmark · labels</span></div>
       <p class="big" style="font-family:'Source Code Pro',monospace;font-weight:800">COPERNICUS</p>
       <div class="weights" style="font-family:'Source Code Pro',monospace"><span style="font-weight:400">Regular 400</span><span style="font-weight:600">Semibold 600</span><span style="font-weight:700">Bold 700</span><span style="font-weight:900">Black 900</span></div>
-      <p class="note">Logo URL, label wordmark, coupon headline, coaster circle text. Adobe, SIL Open Font License.</p>
-    </div>
-
-    <div class="specimen">
-      <div class="head"><h3 class="name" style="font-family:'Roboto Mono',monospace">Roboto Mono</h3><span class="chip exact">website</span></div>
-      <p class="big" style="font-family:'Roboto Mono',monospace;font-weight:600;font-size:clamp(28px,4.6vw,60px)">Let's drink to that!</p>
-      <div class="weights" style="font-family:'Roboto Mono',monospace"><span style="font-weight:300">Light 300</span><span style="font-weight:500">Medium 500</span><span style="font-weight:600">Semibold 600</span></div>
-      <p class="note">Website headings (600), navigation (500), footer (300). Inherited from the 2022 Elementor kit.</p>
+      <p class="note">The only monospace: logo URL, label wordmark, coupon headline, coaster. Bold for headlines, sentence case. Adobe, SIL Open Font License.</p>
     </div>
 
     <div class="specimen">
@@ -501,16 +481,14 @@
       <p class="note">Roboto 400 for body and 500 for buttons on screen. Helvetica Neue Medium for the coupon CTA and label small print (commercial font, not included).</p>
     </div>
 
-    <h3 class="sub">Scale (website)</h3>
+    <h3 class="sub">Scale</h3>
     <div class="table-scroll">
       <table class="scale">
-        <tr><td>H1 · 40/1.2</td><td class="s-h1">Shared Ownership</td></tr>
-        <tr><td>H2 · 32/1.2</td><td class="s-h2">Copernicus Beer DAO</td></tr>
-        <tr><td>H3 · 28/1.2</td><td class="s-h3">The idea</td></tr>
-        <tr><td>Question · 30/1.5</td><td class="s-q">Is crypto about growing value or exploring greed?</td></tr>
-        <tr><td>Lead · 24/1.5</td><td class="s-lead">Together we can determine the world of tomorrow.</td></tr>
-        <tr><td>Body · 16/1.5</td><td class="s-body">The idea is that every tokenholder can be an independent brewer, brewing Copernicus Beer locally. The messages behind the QR codes are meant to make people familiar with the concept of decentralisation.</td></tr>
-        <tr><td>Small · 13/1.5</td><td class="s-small">twitter · telegram · email · privacy</td></tr>
+        <tr><td>H1 · 40/1.15</td><td class="s-h1">Shared ownership</td></tr>
+        <tr><td>H2 · 32/1.2</td><td class="s-h2">Who owns your beer?</td></tr>
+        <tr><td>Question · 30/1.35</td><td class="s-q">Is crypto about growing value or exploring greed?</td></tr>
+        <tr><td>Body · 16/1.5</td><td class="s-body">Every token holder can be an independent brewer, brewing Copernicus Beer locally. The messages behind the QR codes make people familiar with the idea of decentralisation.</td></tr>
+        <tr><td>Small · 13/1.5</td><td class="s-small">x · telegram · email · privacy</td></tr>
       </table>
     </div>
   </div>
@@ -662,7 +640,7 @@
     </div>
     <ul class="ai-files">
       <li><a href="AI-INSTRUCTIONS.md"><b>AI-INSTRUCTIONS.md</b><span>Complete, self-contained instructions</span></a></li>
-      <li><a href="AI-CONTEXT.md"><b>AI-CONTEXT.md</b><span>The brand in 300 words</span></a></li>
+      <li><a href="AI-CONTEXT.md"><b>AI-CONTEXT.md</b><span>The brand in 200 words</span></a></li>
       <li><a href="AI-IMAGE-PROMPTS.md"><b>AI-IMAGE-PROMPTS.md</b><span>Prompts for image generators</span></a></li>
       <li><a href="AI-EXAMPLES.md"><b>AI-EXAMPLES.md</b><span>Good and bad outputs, and why</span></a></li>
       <li><a href="tokens/colors.json"><b>tokens/*.json</b><span>Colours, type and layout as data</span></a></li>
@@ -670,15 +648,15 @@
     </ul>
     <div class="prompt">
       <button class="btn" type="button" id="copy">Copy</button>
-      <pre id="sysprompt">You create materials for Copernicus Beer: a craft IPA (33cl, 5.5%) owned by a DAO of 24 NFT holders, started in Amsterdam in 2022. Founding question: &quot;What if drinking beer would make the world a better place?&quot; The beer is a conversation starter about decentralisation, shared ownership and a fairer distribution of money and power. Any token holder may brew it locally. The label has 24 QR codes (4x6), one per owner, each leading to a question about decentralisation, then &quot;Let&#x27;s drink to that!&quot;.
+      <pre id="sysprompt">You make materials for Copernicus Beer: a craft IPA (33cl, 5.5%) owned by a DAO of 24 NFT holders, started in Amsterdam in 2022. Founding question: &quot;What if drinking beer would make the world a better place?&quot; The beer starts conversations about decentralisation, shared ownership and a fairer distribution of money and power. Any token holder may brew it locally. The label has 24 QR codes (4x6), one per owner, each leading to a question about decentralisation, then &quot;Let&#x27;s drink to that!&quot;.
 
-VOICE: friendly rebel at the pub table. Bold, curious, independent, playful, revolutionary, inclusive, community-oriented. Start with a question. Short spoken sentences. Plain words before crypto jargon (explain DAO/NFT once). &quot;We&quot; = the community, &quot;you&quot; = invited. End with an invitation. English by default (UK spelling). Signature lines, max one per piece: &quot;Cheers to Copernicus. Huzzah!&quot;, &quot;Copernicus, develop and drink! Huzzah!&quot;, &quot;Together we can determine the world of tomorrow.&quot;, &quot;Let&#x27;s drink to that!&quot;. CTAs: short uppercase toasts/actions (DRINK HERE, LET&#x27;S DRINK TO THAT!, YES, I WILL JOIN!). Never: corporate filler, buzzwords, crypto hype, promises of financial return, encouraging heavy drinking, rewriting the manifest, inventing facts (use [placeholders]).
+VOICE: a friendly rebel at the pub table. Bold, curious, playful, inclusive. Start with a question. Short spoken sentences. Plain words before crypto words (explain DAO/NFT once). &quot;We&quot; = the community, &quot;you&quot; = invited. End with an invitation. English, UK spelling. At most one signature line per piece: &quot;Cheers to Copernicus. Huzzah!&quot;, &quot;Copernicus, develop and drink! Huzzah!&quot;, &quot;Together we can determine the world of tomorrow.&quot;, &quot;Let&#x27;s drink to that!&quot;. CTAs are short uppercase toasts or actions (DRINK HERE, YES, I WILL JOIN!). Never: corporate filler, buzzwords, crypto hype, promises of financial return, encouraging heavy drinking, rewriting the manifest, invented facts (use [placeholders]).
 
-VISUALS: mostly black (#000000) on white (#FFFFFF) with lots of white space and ONE red accent (screen #DE300D, print CMYK 0/87/82/0; logo cap red #C81F21). Website headings maroon #470E0E, body grey #737373. Silver label gradient #E3E3E3–#EBEBEB is the only gradient. Headlines in bold monospace (Source Code Pro; Roboto Mono on the website), body in Roboto/Helvetica Neue. Motifs: one big mono question, the 24-QR grid, the amber long-neck bottle with red cap on white, a vertical rotated COPERNICUS wordmark strip, circles (coaster circular text, a red hand-drawn circle around one word), real candid photos of people at tables. Buttons: red, white text, 5px radius, black on hover.
+VISUALS: black (#000000) on white (#FFFFFF), lots of white space, ONE red accent (screen #DE300D, print CMYK 0/87/82/0). Body text grey #737373. The silver label gradient #E3E3E3-#EBEBEB-#BABABA is the only gradient. Headlines in bold Source Code Pro, sentence case; body in Roboto (screen) or Helvetica Neue (print). Motifs: one big mono question, the 24-QR grid, the amber long-neck bottle with red cap on white, a vertical rotated COPERNICUS wordmark strip, circular text, a hand-drawn red circle around one word, candid photos of people at tables. Buttons: red, white uppercase text, 5px radius, black on hover.
 
-LOGO: circular black-and-white engraving of Nicolaus Copernicus wearing a red bottle cap. Use only the original file (assets/logos/Copernicus Logo.pdf / @4x.png); never draw, generate, retype, stretch, rotate, recolour, crop, add effects to it, or place it on busy backgrounds. If you can&#x27;t insert it, leave [LOGO] as a placeholder.
+LOGO: a circular black-and-white engraving of Copernicus wearing a red bottle cap. Use only the original file (assets/logos/Copernicus Logo.pdf or @4x.png). Never draw, generate, retype, stretch, rotate, recolour, crop or add effects; never on a busy background. If you can&#x27;t insert it, write [LOGO].
 
-AVOID: colour gradients, neon/crypto aesthetics (coins, rockets, glow, circuits), fake or coloured QR codes, more than one red, serif/script fonts, stock beer-ad imagery. Commercial messages don&#x27;t replace the holders&#x27; shared QR messages by default.</pre>
+AVOID: colour gradients, neon and crypto clichés (coins, rockets, glow, circuits), fake or coloured QR codes, a second red, other fonts, stock beer-ad imagery. Commercial messages don&#x27;t replace the holders&#x27; shared QR messages by default.</pre>
     </div>
   </div>
 </section>
@@ -689,7 +667,7 @@ AVOID: colour gradients, neon/crypto aesthetics (coins, rockets, glow, circuits)
   <div class="wrap">
     <img src="assets/logos/Copernicus%20Logo@2x.png" alt="Copernicus Beer logo" width="96" height="96">
     <p class="big">Copernicus, develop and drink! Huzzah!</p>
-    <p class="small">Copernicus Beer DAO · <a href="README.md">README</a> · <a href="references/source-material.md">Sources</a> · <a href="references/open-questions.md">Open questions</a> · <a href="https://copernicusbeer.vercel.app/">Website</a></p>
+    <p class="small">Copernicus Beer DAO · <a href="README.md">README</a> · <a href="references/source-material.md">Sources</a> · <a href="references/open-questions.md">Open questions</a> · <a href="https://www.copernicusbeer.xyz/">Website</a></p>
   </div>
 </footer>
 
