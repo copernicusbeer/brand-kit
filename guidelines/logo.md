@@ -58,6 +58,6 @@ Byte-identical copies of the originals in [zineatoo/Copernicus](https://github.c
 
 ## Variants seen in use
 
-- **Black outer ring** ([`website-logo-ring-variant.webp`](../assets/examples/website-logo-ring-variant.webp)): seen on the old website. No source file. Don't use it until the designer confirms it.
+- **Black outer ring** ([`website-logo-ring-variant.webp`](../assets/examples/website-logo-ring-variant.webp)): the portrait without the URL, inside a thin black ring. Established in the 2024 Canva social posts ([`social-new-beer-2024.webp`](../assets/examples/social-new-beer-2024.webp) and two more in [`assets/examples/`](../assets/examples/)) and on the old website. The URL is then set below it as text in Source Code Pro. Use it only in the social square layout ([applications.md](applications.md#social-media)). The source is in the Copernicus Canva account. There is no file in this kit, see [open question 9](../references/open-questions.md).
 - **Small logo at the top of the label strip:** established.
 - A 2022 commit "delete logo with wrong domain" shows that a variant with another domain was withdrawn.

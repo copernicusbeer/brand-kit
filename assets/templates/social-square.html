@@ -8,7 +8,7 @@
   Copernicus Beer: square social post (1080 × 1080).
   How to use: open in a browser, click any text to edit it, then take a
   screenshot of the 1080 × 1080 frame (or use your browser's "capture node screenshot").
-  Variants: add class "is-photo" or "is-grid" to <main class="post">.
+  Variants: add class "is-photo", "is-grid" or "is-canva" to <main class="post">.
 -->
 <style>
   @font-face { font-family: "Source Code Pro"; font-weight: 200 900; src: url("../fonts/SourceCodeVF-Upright.otf.woff2") format("woff2"); }
@@ -34,6 +34,13 @@
   /* variant: QR grid behind the bottle */
   .is-grid .grid { position: absolute; inset: 70px 70px 300px; background: url("../examples/label-qr-grid.webp") center / contain no-repeat; opacity: .14; }
   .is-grid .question { position: relative; }
+  /* variant: the established 2024 Canva layout (see guidelines/applications.md#social-media) */
+  .is-canva { display: flex; flex-direction: column; align-items: center; padding: 76px 0 70px; text-align: center; }
+  .is-canva .ring { width: 228px; height: 228px; }
+  .is-canva .question { flex: 1; display: flex; align-items: center; font-size: 104px; line-height: 1.15; letter-spacing: 0; }
+  .is-canva .question em { font-style: normal; color: var(--red); }
+  .is-canva .cta { width: 396px; padding: 28px 0; border-radius: 12px; background: var(--red); color: var(--paper); font: 500 34px/1 var(--sans); text-transform: uppercase; }
+  .is-canva .url { margin: 26px 0 0; font: 400 26px/1 var(--mono); }
   .note { max-width: 1080px; margin: 16px auto 0; font: 400 14px/1.5 var(--sans); color: #54595F; }
 </style>
 </head>
@@ -69,6 +76,15 @@
   </div>
 </main>
 <p class="note">Variant C: the 24-QR grid as a faint motif. Never put the logo on top of the grid.</p>
+
+<!-- Variant D: established 2024 Canva layout -->
+<main class="post is-canva" contenteditable="true" spellcheck="false" style="margin-top:40px">
+  <img class="ring" src="../examples/website-logo-ring-variant.webp" alt="Copernicus Beer logo with a black ring">
+  <h1 class="question">Are<br>we<br>early?</h1>
+  <div class="cta">Drink here</div>
+  <p class="url">www.copernicusbeer.xyz</p>
+</main>
+<p class="note">Variant D: the layout of the 2024 X posts. Logo with ring, a short headline on stacked lines, a red button and the URL. For a pun, wrap the beer part in &lt;em&gt; to make it red: SEPTEM&lt;em&gt;BEER&lt;/em&gt;. The ring logo here is a 350 px web copy; export a sharper one from Canva for print.</p>
 
 </body>
 </html>

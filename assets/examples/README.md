@@ -1,6 +1,6 @@
 # Examples
 
-Reference images showing how the brand has been applied. They are copied from the website (already optimised as WebP) and renamed for clarity. They are **references, not master assets**: for production, use the originals in `assets/logos/`, `assets/coasters/` and `assets/timestamps/`.
+Reference images showing how the brand has been applied. They are copied from the website and X (as WebP) and renamed for clarity. They are **references, not master assets**: for production, use the originals in `assets/logos/`, `assets/coasters/` and `assets/timestamps/`.
 
 | File | What | Original name on website |
 |---|---|---|
@@ -10,7 +10,10 @@ Reference images showing how the brand has been applied. They are copied from th
 | `label-preview.webp` | WebP preview of the final label (original JPEG in `assets/timestamps/`) | — |
 | `label-strip-website.webp` | Label strip used for the scrolling animation on QR pages | `bewegend-label-2-2100.webp` |
 | `label-caps-grid.webp` | Caps-grid label: 24 caps, one revealing a QR code (Beer DAO animation still) | `cth-ani-poster.webp` |
-| `website-logo-ring-variant.webp` | Logo with a black outer ring (**unverified variant**) | `copernicusbeer-logo-black-1200.webp` |
+| `website-logo-ring-variant.webp` | Logo with a black outer ring (used in the 2024 social posts, no source file) | `copernicusbeer-logo-black-1200.webp` |
+| `social-new-beer-2024.webp` | Square post "There is a new beer on the block." (Canva template, 28 April 2024) | X @copernicusbeer, 680 px |
+| `social-are-we-early-2024.webp` | Square post "Are we early?" (Canva template, 25 May 2024) | X @copernicusbeer, 680 px |
+| `social-septembeer-2024.webp` | Square post "SEPTEMBEER" with BEER in red (Canva template, 6 September 2024) | X @copernicusbeer, 540 px |
 | `collab-devils-share.webp` | Collab lock-up Copernicus × Devil's Share | `collab-logo-cpbeer-devils-1200.webp` |
 | `event-novemberfest-2022.webp` | Event graphic "COP NOV FST" (with NFT Playground) | `cop-nov-fst-1200.webp` |
 | `event-crypto-octoberfest-2023.webp` | Event graphic Crypto Octoberfest | `crypto-octoberfest-twitter-1200.webp` |

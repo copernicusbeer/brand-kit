@@ -26,6 +26,10 @@ Everything in this kit comes from the sources below. Audit: December 2026.
 - **2022–2026:** the WordPress/Elementor site and its static migration. Source of the screen colours (Web Red, Maroon, Text Grey, Slate), the button and info-box patterns, the manifest text, the QR-page questions, event copy and photos (selected copies in `assets/examples/`).
 - **2026:** the new site at [www.copernicusbeer.xyz](https://www.copernicusbeer.xyz) ([copernicusbeer/website](https://github.com/copernicusbeer/website)). Source of the current domain and the QR-page routes.
 
+## 3a. Social posts
+
+Three square posts from X @copernicusbeer (April, May and September 2024), made from Bas's Canva template. Copies are in `assets/examples/social-*-2024.webp`. The dates come from the X media IDs. Fonts and the Canva account: Casper Roerdinkholder, WhatsApp, 4 August 2025.
+
 ## 4. Token-holder input
 
 A Dutch **letter from Bas to fellow token holders (2026)**. It is not reproduced, because this repository is public and the letter was addressed to holders. Its content is used with attribution in [BRAND.md](../BRAND.md#what-it-stands-for) (core idea, the Copernicus check) and [guidelines/qr-codes.md](../guidelines/qr-codes.md) (meaning of the codes, commercial-use proposal). The Notion page it cites was not consulted.
@@ -42,6 +46,8 @@ A Dutch **letter from Bas to fellow token holders (2026)**. It is not reproduced
 | Logo disc `#F5F5F5` | PDF fill operator | Exact |
 | Fonts in PDFs | `pdffonts` | Exact |
 | Font on the label | Visual comparison | Likely |
+| Social button red `#FA3131` | Colour quantisation of the button in the 2024 X posts (JPEG) | Approximate |
+| Social layout proportions | Measured on the 680 px posts | Approximate |
 
 ## 6. Third-party assets
 

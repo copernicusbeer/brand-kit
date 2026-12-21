@@ -30,10 +30,20 @@ Live at [www.copernicusbeer.xyz](https://www.copernicusbeer.xyz) (source: [coper
 - Keep the `/qr01/` … `/qr24/` paths working: they are printed on bottles.
 - Respect `prefers-reduced-motion`, and keep text readable before any animation loads.
 
-## Social media *(proposal)*
+## Social media
+
+**Square post (established).** Bas's Canva template, used on X in 2024 ([`social-new-beer-2024.webp`](../assets/examples/social-new-beer-2024.webp), [`social-are-we-early-2024.webp`](../assets/examples/social-are-we-early-2024.webp), [`social-septembeer-2024.webp`](../assets/examples/social-septembeer-2024.webp)). Template: [`social-square.html`](../assets/templates/social-square.html) variant D. Top to bottom, all centred on white:
+
+1. **Logo** with the black outer ring, about 21% of the width, about 7% from the top.
+2. **Headline** in bold Source Code Pro, black, on two to three short lines. A question or a short statement ("Are we early?", "There is a new beer on the block."). A one-word pun may be set in capitals, with the beer part in red ("SEPTEM**BEER**").
+3. **Button**: a red block of about 37% of the width with small rounded corners, and a short CTA in white uppercase sans, regular weight ("CHECK BOOTH", "BEERMONTHS!").
+4. **URL** `www.copernicusbeer.xyz` in small Source Code Pro regular, directly below the button.
+
+Measured from the posts: the button red is about `#FA3131` (JPEG, so approximate; probably Canva's `#FF3131`). The button font is Helvetica Now according to Casper Roerdinkholder (August 2025, not verified). Both are in [open questions](../references/open-questions.md) 6 and 11. For new posts, use Web Red and Roboto 500 until those are decided.
+
+*(proposal)*
 
 - **Avatar:** `Copernicus Logo wbg@4x.png`.
-- **Square post (1080 × 1080):** white, one bold mono question, small logo at the bottom.
 - **Photo post:** a real photo, with a short headline on a calm area or a white band.
 - **Story (1080 × 1920):** the vertical wordmark strip on the left, the question on the right.
 - At most two hashtags. Handle `@copernicusbeer`.
