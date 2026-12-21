@@ -1,0 +1,62 @@
+{
+  "$description": "Copernicus Beer layout and component tokens. Colour names refer to tokens/colors.json, type styles to tokens/typography.json. Usage: STYLE.md.",
+  "version": "1.1.0",
+  "updated": "2026-12-16",
+  "roles": {
+    "background": "paper",
+    "text": "text_grey",
+    "heading": "ink",
+    "accent": "web_red",
+    "accent_print": "coupon_red",
+    "border": "silver",
+    "panel": "silver"
+  },
+  "layout": {
+    "reading_width": "800px",
+    "gutter": "20px",
+    "gutter_mobile": "16px",
+    "alignment": "Centred, one focal point, generous white space",
+    "breakpoints": { "tablet": "1024px", "mobile": "767px" }
+  },
+  "spacing": { "xs": "4px", "s": "8px", "m": "12px", "base": "20px", "l": "30px", "xl": "40px", "xxl": "60px" },
+  "radius": {
+    "button": "5px",
+    "input": "3px",
+    "circle": "50%",
+    "note": "Circles stay circles. Other shapes have square corners or a 5px radius."
+  },
+  "border": {
+    "hairline": "1px solid #E3E3E3",
+    "info_box": "2px solid #54595F"
+  },
+  "shadow": {
+    "floating": "0 12px 24px rgba(0,0,0,.08)",
+    "note": "Only for floating UI such as menus. Never on the logo."
+  },
+  "motion": {
+    "button": "background-color .2s",
+    "reduced_motion": "Turn all animation off under prefers-reduced-motion."
+  },
+  "components": {
+    "button": {
+      "background": "web_red", "color": "paper", "hover_background": "ink",
+      "padding": "20px 40px", "radius": "5px", "type": "button",
+      "copy": ["DRINK HERE", "LET'S DRINK TO THAT!", "ORDER NOW", "YES, I WILL JOIN!"]
+    },
+    "qr_info_box": {
+      "border": "2px solid #54595F", "padding": "20px 22px", "type": "question",
+      "use": "The 'What if drinking beer…' box at the end of each QR page"
+    },
+    "highlight_circle": {
+      "stroke": "web_red", "stroke_width": "6px",
+      "use": "Hand-drawn ellipse around one key word in a headline. One per composition."
+    },
+    "photo_band": {
+      "overlay": "photo at brightness 0.45-0.55", "color": "paper", "type": "h2",
+      "use": "Full-width call to action on a darkened real photo"
+    },
+    "price_list": {
+      "pattern": "Name ······ price, dotted leader, mono 600"
+    }
+  }
+}

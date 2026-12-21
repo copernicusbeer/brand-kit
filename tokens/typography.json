@@ -1,0 +1,47 @@
+{
+  "$description": "Copernicus Beer typography. Sizes in px. Usage: STYLE.md.",
+  "version": "1.1.0",
+  "updated": "2026-12-16",
+  "families": {
+    "mono": {
+      "name": "Source Code Pro",
+      "role": "Headlines, wordmark, labels, quotes. The only monospace.",
+      "file": "assets/fonts/SourceCodeVF-Upright.otf.woff2",
+      "weights": "200-900 (variable)",
+      "license": "SIL OFL 1.1",
+      "source": "Logo URL, coupon headline and coaster (embedded in the PDFs); label wordmark (visual match)",
+      "stack": "\"Source Code Pro\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    },
+    "sans": {
+      "name": "Roboto",
+      "role": "Body text and buttons on screen.",
+      "file": "assets/fonts/roboto-latin.woff2",
+      "weights": "300-700 (variable)",
+      "license": "Apache 2.0",
+      "stack": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    },
+    "print_sans": {
+      "name": "Helvetica Neue",
+      "role": "Body text and small print in print (coupon CTA, label legal text).",
+      "license": "Commercial, not included",
+      "stack": "\"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif"
+    }
+  },
+  "rules": {
+    "headline_case": "sentence",
+    "headline_tracking": "-0.03em",
+    "body_min_size": 16,
+    "no_other_typefaces": true
+  },
+  "styles": {
+    "wordmark": { "family": "mono", "weight": 700, "case": "uppercase", "rotate": "90deg, reading bottom-to-top", "use": "COPERNICUS on the label strip. Not a logo." },
+    "display":  { "family": "mono", "weight": 700, "size": "clamp(40px, 7vw, 96px)", "line_height": 1.05 },
+    "h1":       { "family": "mono", "weight": 700, "size": 40, "size_mobile": 32, "line_height": 1.15 },
+    "h2":       { "family": "mono", "weight": 700, "size": 32, "size_mobile": 26, "line_height": 1.2 },
+    "h3":       { "family": "mono", "weight": 700, "size": 24, "line_height": 1.25 },
+    "question": { "family": "mono", "weight": 600, "size": 30, "size_mobile": 22, "line_height": 1.35 },
+    "body":     { "family": "sans", "weight": 400, "size": 16, "line_height": 1.5, "color": "text_grey" },
+    "button":   { "family": "sans", "weight": 500, "size": 18, "line_height": 1, "case": "uppercase" },
+    "small":    { "family": "mono", "weight": 400, "size": 13, "line_height": 1.5 }
+  }
+}
